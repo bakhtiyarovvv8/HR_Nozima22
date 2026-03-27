@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HR Academy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>HR Nozima Yunusova</h1>
+<p>HR sohasiga 0 dan qadam qo‘ying!</p>
+<ul>
+<li>✨ HR sohasiga endi kirishni xohlayotgan bo‘lsangiz</li>
+<li>✨ O‘z yo‘nalishingizni topa olmay yurgan bo‘lsangiz</li>
+<li>✨ Uydan turib daromad qilishni istasangiz</li>
+<li>✨ Yangi kasb o‘rganib mustaqil bo‘lishni xohlasangiz</li>
+</ul>
+<button onclick="scrollToCourses()">Boshlash</button>
+</header>
+
+<section>
+<h2>Men haqimda</h2>
+
+<div class="about">
+<div>
+<p>💼 Men — moliya, buxgalteriya va HR yo‘nalishlarini chuqur o‘zlashtirgan HR mutaxassisiman.</p>
+<p>2011-yilda Toshkent Davlat Iqtisodiyot Universitetining Marketing yo‘nalishini tamomladim.</p>
+<p>2016-yildan SAMO korxonasida iqtisodchi va kadrlar bo‘limi boshlig‘i lavozimlarida ishladim.</p>
+<p>Effekt Moliya o‘quv markazida 1C dasturini tamomladim.</p>
+<p>2023-yilda Toshkent Moliya Institutini magistratura darajasi bilan bitirdim.</p>
+<ul>
+<li>✔ Buxgalter-iqtisodchi</li>
+<li>✔ Auditor</li>
+<li>✔ Tadqiqotchi-pedagog</li>
+</ul>
+</div>
+<div>
+<p>2021-yildan Zuma Pharma korxonasida HR menejer lavozimida ishlayman.</p>
+<p>HR yo‘nalishida bir nechta professional kurslarni tamomlaganman.</p>
+<div class="stats">
+<div class="stat"><h3>7+</h3><p>yillik HR tajriba</p></div>
+<div class="stat"><h3>10+</h3><p>HR shablonlar</p></div>
+<div class="stat"><h3>100%</h3><p>mamnun talabalar</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="courses">
+<h2>Mening kurslarim</h2>
+<div class="courses">
+
+<div class="course">
+<div>
+<h3>Onlayn rekruting kursi</h3>
+<ul>
+<li>Narxi: 1 050 000 so'm </li>
+<li>Siz olasiz: 10 ta darslik +1 ta bonus dars (Al yordamida video yaratish)</li>
+<li>Telegram guruh + mentorlik yordam</li>
+<li>Uyga vazifalar + feedback + Sertifikat</li>
+<li>Tayyor darsliklarga bir umr kirish huquqi</li>
+<li>Rekrutingga oid tayyor shablonlar to'plami</li>
+</ul>
+</div>
+<button onclick="openModal('recruiting')">Batafsil</button>
+</div>
+
+<div class="course">
+<div>
+<h3>Suniy intellekt kursi </h3>
+<ul>
+<li>Narhi: 355 000 so'm</li>
+<li>Siz olasiz: 10 ta dars</li>
+<li>Telegram guruh + mentorlik yordam</li>
+<li>Uyga vazifalar + feedback + Sertifikat</li>
+<li>Tayyor darsliklarga bir umr kirish huquqi</li>
+</ul>
+</div>
+<button onclick="openModal('ai')">Batafsil</button>
+</div>
+
+</div>
+</section>
+
+<section class="cta">
+<button onclick="openTelegram()">Kursga yozilish</button>
+</section>
+
+<footer>
+© 2026 HR Academy
+</footer>
+
+<!-- Modal -->
+<div class="modal" id="modal">
+<div class="modal-content" id="modalContent"></div>
+</div>
+
+<script>
+function scrollToCourses(){
+  document.getElementById("courses").scrollIntoView({behavior:"smooth"});
+}
+
+function openModal(course){
+  let text="";
+  if(course==="recruiting"){
+    text=`
+<h2>Onlayn Rekruting Kursi</h2>
+<p>Bu kursdagi darslar</p>
+<ul>
+<li>1-dars. Rekruting nima? Rekruting nima uchun muhim? Rekruter kim va qanday vazifalarni bajaradi?</li>
+<li>2-dars. Rekruting jarayonining asosiy bosqichlari, ariza va lavozim profili.</li>
+<li>3-dars. Qidiruv strategiyasi. Nomzod qidirish va yollash usullari. E'lon yozish.</li>
+<li>4-dars. Ish taklifi va ishga qabul qilish jarayoni.</li>
+<li>5-dars. Nomzodlarni samarali baholash.</li>
+<li>6-dars. Adaptatsiya va onboarding.</li>
+<li>7-dars. HH.uz saytida ishlash.</li>
+<li>8-dars. Ekspatlarni ishga yollash yo'llari.</li>
+<li>9-dars. Onlayn rekruting qilish.</li>
+<li>10-dars. Exit intervyu.</li>
+<li>11-dars. Bonus darslik: Suniy intellekt (AI) yordamida video yaratish.</li>
+</ul>
+<button class="close" onclick="closeModal()">Yopish</button>
+`;
+  }
+  if(course==="ai"){
+    text=`
+<h2>Suniy Intellekt Kursi</h2>
+<p>Bu kursdagi darslar</p>
+<ul>
+<li>1-Dars. Veo3 yordamida video generatsiya qilish.</li>
+<li>2-Dars. Flow saytiga pullik obuna bo'lish.</li>
+<li>3-Dars. Whisk lab saytida ishlash va Flow saytida ishlashni o'rganish.</li>
+<li>4-Dars. Chat GPT va Whisk saytlarida video generatsiya qilish.</li>
+<li>5-Dars. Whiskda video generatsiya qilish.</li>
+<li>6-Dars. Flowda rasm yordamida video generatsiya qilish.</li>
+<li>7-Dars. O'z personajingizni yaratish.</li>
+<li>8-Dars. VN da video montaj qilish.</li>
+<li>9-Dars. Suniy intellekt orqali daromad qilish.</li>
+<li>10-Dars. VeoSee Botda ishlash.</li>
+<li>11-Dars. Syntx Alda ishlash.</li>
+<li>12-Dars. Promptlar.</li>
+</ul>
+<button class="close" onclick="closeModal()">Yopish</button>
+`;
+  }
+  document.getElementById("modalContent").innerHTML=text;
+  document.getElementById("modal").style.display="flex";
+}
+
+function closeModal(){
+  document.getElementById("modal").style.display="none";
+}
+
+function openTelegram(){
+  window.open("https://t.me/HR_Nozima","_blank");
+}
+</script>
+
+</body>
+</html>
